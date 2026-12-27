@@ -1,2 +1,2 @@
 # RumahKas
-Atur Keuanganmu
+Atur Keuanganmu Dengan Mudah
